@@ -1,0 +1,58 @@
+[
+  {
+    "id": "fa4a9a88-e2c3-4cca-a222-2e8cb72d5f7e",
+    "content": "code_0 = 0",
+    "level": 1,
+    "language": "python",
+    "category": "general"
+  },
+  {
+    "id": "72bdae31-9ed8-4131-8b57-8c4f9040de90",
+    "content": "code_1 = 1",
+    "level": 1,
+    "language": "python",
+    "category": "general"
+  },
+  {
+    "id": "07921269-bce2-4730-aa4a-a640d6040024",
+    "content": "code_2 = 2",
+    "level": 1,
+    "language": "python",
+    "category": "general"
+  },
+  {
+    "id": "59fa16a5-46ed-4dc0-a016-93746bbdf86a",
+    "content": "code_3 = 3",
+    "level": 1,
+    "language": "python",
+    "category": "general"
+  },
+  {
+    "id": "4f1bafcd-a97e-4ae4-82d3-b82fcc140114",
+    "content": "code_4 = 4",
+    "level": 1,
+    "language": "python",
+    "category": "general"
+  },
+  {
+    "id": "4e2e4ca4-e3c2-4859-adda-f0c2d8cfb376",
+    "content": "def func_0(): pass",
+    "level": 2,
+    "language": "python",
+    "category": "general"
+  },
+  {
+    "id": "1d7beb02-9dcf-472a-989b-d796abab1199",
+    "content": "def func_1(): pass",
+    "level": 2,
+    "language": "python",
+    "category": "general"
+  },
+  {
+    "id": "5dc73c2c-00df-4c22-b5f6-c2852089a9f4",
+    "content": "def func_2(): pass",
+    "level": 2,
+    "language": "python",
+    "category": "general"
+  }
+]
